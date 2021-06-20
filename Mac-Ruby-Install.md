@@ -44,3 +44,38 @@ Mac Ruby Install:
 ==> Pouring rbenv--1.1.2.arm64_big_sur.bottle.tar.gz
 🍺  /opt/homebrew/Cellar/rbenv/1.1.2: 36 files, 124KB
 ```
+
+## ruby 2.5.0 install failed:
+```
+% rbenv install 2.5.0
+Downloading openssl-1.1.1k.tar.gz...
+-> https://dqw8nmjcqpjn7.cloudfront.net/892a0875b9872acd04a9fde79b1f943075d5ea162415de3047c327df33fbaee5
+Installing openssl-1.1.1k...
+Installed openssl-1.1.1k to /Users/apple/.rbenv/versions/2.5.0
+
+Downloading ruby-2.5.0.tar.bz2...
+-> https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.0.tar.bz2
+Installing ruby-2.5.0...
+
+WARNING: ruby-2.5.0 is past its end of life and is now unsupported.
+It no longer receives bug fixes or critical security updates.
+
+ruby-build: using readline from homebrew
+
+BUILD FAILED (macOS 11.4 using ruby-build 20210611)
+
+Inspect or clean up the working tree at /var/folders/zv/49stc5114rv600gcsjm9ptv80000gn/T/ruby-build.20210620213138.4594.xb6UyZ
+Results logged to /var/folders/zv/49stc5114rv600gcsjm9ptv80000gn/T/ruby-build.20210620213138.4594.log
+
+Last 10 log lines:
+    ~~~~~~ ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+compiling ../.././ext/psych/yaml/reader.c
+compiling ../.././ext/psych/yaml/emitter.c
+compiling ../.././ext/psych/yaml/parser.c
+linking shared-object date_core.bundle
+5 warnings generated.
+linking shared-object zlib.bundle
+1 warning generated.
+linking shared-object psych.bundle
+make: *** [build-ext] Error 2
+```
