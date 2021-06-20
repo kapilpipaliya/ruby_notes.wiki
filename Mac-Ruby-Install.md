@@ -79,3 +79,11 @@ linking shared-object zlib.bundle
 linking shared-object psych.bundle
 make: *** [build-ext] Error 2
 ```
+
+## Note:
+try to run `ruby -v` and check if ruby is already installed.
+I already have ruby 2.6 installed:
+```
+ % ruby -v
+ruby 2.6.3p62 (2019-04-16 revision 67580) [universal.arm64e-darwin20]
+```
