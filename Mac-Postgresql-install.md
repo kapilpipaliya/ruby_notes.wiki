@@ -82,3 +82,18 @@ To have launchd start postgresql@11 now and restart at login:
 Or, if you don't want/need a background service you can just run:
   pg_ctl -D /opt/homebrew/var/postgresql@11 start
 ```
+
+## start postgresql
+```
+% brew services start postgresql@11
+==> Tapping homebrew/services
+Cloning into '/opt/homebrew/Library/Taps/homebrew/homebrew-services'...
+remote: Enumerating objects: 1311, done.
+remote: Counting objects: 100% (190/190), done.
+remote: Compressing objects: 100% (133/133), done.
+remote: Total 1311 (delta 74), reused 164 (delta 54), pack-reused 1121
+Receiving objects: 100% (1311/1311), 385.73 KiB | 1.68 MiB/s, done.
+Resolving deltas: 100% (551/551), done.
+Tapped 1 command (28 files, 467.4KB).
+==> Successfully started `postgresql@11` (label: homebrew.mxcl.postgresql@11)
+```
