@@ -87,3 +87,6 @@ I already have ruby 2.6 installed:
  % ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580) [universal.arm64e-darwin20]
 ```
+
+if bundle version not match:
+https://bundler.io/blog/2019/05/14/solutions-for-cant-find-gem-bundler-with-executable-bundle.html
